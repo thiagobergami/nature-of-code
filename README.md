@@ -10,10 +10,10 @@ Shared code lives in [`lib/`](lib/). The [`Terrain` class](lib/terrain.js) calcu
 
 ## Preview locally
 
-Serve the repository root with Python, then visit [localhost:8000](http://localhost:8000/).
+Run the static server from the repository root with Node.js and npm, then visit [127.0.0.1:8000](http://127.0.0.1:8000/).
 
 ```sh
-python3 -m http.server 8000
+npx http-server . -a 127.0.0.1 -p 8000 -c-1
 ```
 
 ## Add a chapter
