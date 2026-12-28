@@ -3,36 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>The Nature of Code – Random Distribution</title>
+    <title>Randomness · The Nature of Code</title>
     <style>
-        body { font-family: system-ui, sans-serif; margin: 24px; }
+        body {
+            margin: clamp(1.25rem, 4vw, 3rem);
+            background: #fbfaf6;
+            color: #25332d;
+            font: 1rem/1.5 system-ui, sans-serif;
+        }
         main { max-width: 800px; margin: auto; }
+        h1 { margin: 0 0 1.5rem; font: clamp(2rem, 5vw, 3.5rem)/1.1 Georgia, serif; }
+        h2 { margin: 0 0 0.75rem; font-size: 1.1rem; }
+        section + section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #d7ded5; }
         canvas { display: block; max-width: 100%; height: auto !important; }
     </style>
 </head>
 <body>
     <main>
-        <h1>Random number distribution - accepted/reject random</h1>
-        <div id="random-distribution"></div>
-        <hr>
-        <h1>Random walker - mouse follower</h1>
-        <div id="random-walker"></div>
-        <h1>Random walker - Perlin Noise</h1>
-        <div id="random-walker-perlin-noise"></div>
-        <hr>
-        <h1>Random Gaussian</h1>
-        <div id="random-gaussian"></div>
-        <hr>
-        <h1>Perlin Noise</h1>
-        <div id="perlin-noise"></div>
-        <hr>
-        <h1>Color Noise</h1>
-        <div id="color-noise"></div>
-        <hr>
-        <h1>Terrain Noise</h1>
-        <div id="terrain-noise"></div>
-        <hr>
-
+        <h1>Randomness</h1>
+        <section>
+            <h2>Random number distribution with acceptance–rejection sampling</h2>
+            <div id="random-distribution"></div>
+        </section>
+        <section>
+            <h2>Random walker following the mouse</h2>
+            <div id="random-walker"></div>
+        </section>
+        <section>
+            <h2>Random walker with Perlin noise</h2>
+            <div id="random-walker-perlin-noise"></div>
+        </section>
+        <section>
+            <h2>Random Gaussian</h2>
+            <div id="random-gaussian"></div>
+        </section>
+        <section>
+            <h2>Perlin Noise</h2>
+            <div id="perlin-noise"></div>
+        </section>
+        <section>
+            <h2>Color Noise</h2>
+            <div id="color-noise"></div>
+        </section>
+        <section>
+            <h2>Terrain Noise</h2>
+            <div id="terrain-noise"></div>
+        </section>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/p5@1/lib/p5.min.js"></script>
     <script src="count-randoms-dist.js"></script>
