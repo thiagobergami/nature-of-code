@@ -2,7 +2,7 @@ function perlinNoise(p) {
   let noiseTime = 0;
 
   p.setup = function () {
-    p.createCanvas(640, 240);
+    p.createCanvas(800, 600);
     p.background(255);
     p.noStroke();
     p.fill(0, 10);

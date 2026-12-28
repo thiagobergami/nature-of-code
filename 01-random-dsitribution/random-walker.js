@@ -17,7 +17,7 @@ function walkerSketch(p) {
 
     step() {
       const followMouse = p.random(1);
-      if (followMouse < 0.0) {
+      if (followMouse < 0.4) {
         const dx = p.mouseX - this.x;
         const dy = p.mouseY - this.y;
         const distance = Math.hypot(dx, dy);
