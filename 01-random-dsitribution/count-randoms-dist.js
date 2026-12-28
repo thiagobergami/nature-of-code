@@ -3,11 +3,21 @@ function setup() {
   noLoop();
 }
 
+function acceptRejectRandom(binCount) {
+  while (true) {
+    let r1 = random(binCount);
+    let r2 = random(binCount);
+    if (r2 < r1) {
+      return r1;
+    }
+  }
+}
+
 function countRandom(binCount, sampleSize) {
   const counts = Array(binCount).fill(0);
   console.log(counts)
   for (let i = 0; i < sampleSize; i++) {
-    const value = floor(random(binCount));
+    const value = floor(acceptRejectRandom(binCount));
     counts[value]++;
   }
 
