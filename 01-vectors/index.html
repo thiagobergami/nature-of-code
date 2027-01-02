@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Randomness · The Nature of Code</title>
+    <style>
+        body {
+            margin: clamp(1.25rem, 4vw, 3rem);
+            background: #fbfaf6;
+            color: #25332d;
+            font: 1rem/1.5 system-ui, sans-serif;
+        }
+        main { max-width: 800px; margin: auto; }
+        h1 { margin: 0 0 1.5rem; font: clamp(2rem, 5vw, 3.5rem)/1.1 Georgia, serif; }
+        h2 { margin: 0 0 0.75rem; font-size: 1.1rem; }
+        section + section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #d7ded5; }
+        canvas { display: block; max-width: 100%; height: auto !important; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>01 - Vectors</h1>
+        <section>
+            <h2>Bouncing Ball</h2>
+            <div id="bouncing-ball"></div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1/lib/p5.min.js"></script>
+    <script src="boucing-ball.js"></script>
+</body>
+</html>
